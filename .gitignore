@@ -1,0 +1,4 @@
+echo "*.ppm" > .gitignore
+echo "secuencial" >> .gitignore
+echo "paralelo_base" >> .gitignore
+echo "optimizacion_spmd" >> .gitignore
